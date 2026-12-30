@@ -8,10 +8,12 @@
 
 | 选择一个版本 | 适合谁 | 打开方法 |
 | --- | --- | --- |
-| **[下载安装版](https://github.com/longbongtong/studio-panel-releases/releases/download/v0.19.23.88/StudioPanel-0.19.23.88-win-x64-Setup.exe)** · 255 MB | 首次使用，推荐 | 双击安装，完成后从开始菜单打开「工作中控台」。 |
-| **[下载免安装版](https://github.com/longbongtong/studio-panel-releases/releases/download/v0.19.23.88/StudioPanel-0.19.23.88-win-x64-Portable.zip)** · 247 MB | 想直接解压试用 | 解压到新文件夹，双击「工作中控台.exe」。请保留旁边的 `speech` 文件夹。 |
+| **[下载安装版](https://github.com/longbongtong/studio-panel-releases/releases/download/v0.19.23.88/StudioPanel-0.19.23.88-win-x64-Setup.exe)** · 207 MB | 首次使用，推荐 | 双击安装，完成后从开始菜单打开「工作中控台」。 |
+| **[下载免安装版](https://github.com/longbongtong/studio-panel-releases/releases/download/v0.19.23.88/StudioPanel-0.19.23.88-win-x64-Portable.zip)** · 200 MB | 想直接解压试用 | 解压到新文件夹，双击「工作中控台.exe」。请保留旁边的 `speech` 文件夹。 |
 
 两个版本都包含离线听写模型和 Python 运行环境。下载无需登录 GitHub。GitHub 页面自动生成的 **Source code** 压缩包只包含此发布库的说明文件。
+
+公开版使用原创机器人状态图标、铃铛提醒、提示音和完成徽章。
 
 ## 第一次使用
 
@@ -30,5 +32,4 @@
 
 离线识别使用 **SenseVoiceSmall**，由阿里巴巴集团 FunAudioLLM / FunASR 团队开发。[原始模型](https://huggingface.co/FunAudioLLM/SenseVoiceSmall) · [模型许可与说明](https://github.com/QwenAudio/SenseVoice/blob/995f3f014d60436dd3f0272b1cad4daa6a46d35c/MODEL_LICENSE.md) · [sherpa-onnx 的 INT8 转换版](https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17.tar.bz2)
 
-随包提供 Python、sherpa-onnx 和 ONNX Runtime，许可说明见 `speech` 目录。软件中的第三方图像、动画与声音素材归各自权利人所有。
-
+随包提供 Python、sherpa-onnx 和 ONNX Runtime，许可说明见 `speech` 目录。
